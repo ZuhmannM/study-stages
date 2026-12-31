@@ -1,0 +1,92 @@
+/* Menüs und Menüleiste */
+"Session" = "Sitzung";
+"Start" = "Starten";
+"Pause" = "Anhalten";
+"Resume" = "Weiter";
+"Skip" = "Überspringen";
+"Back" = "Zurück";
+"Add 5 Minutes" = "5 Minuten länger";
+"%@, %@ left" = "%1$@, noch %2$@";
+"%@, %@ left, paused" = "%1$@, noch %2$@, angehalten";
+"No active session" = "Keine Sitzung aktiv";
+"Start Session" = "Sitzung starten";
+"Open Window" = "Fenster öffnen";
+"Quit" = "Beenden";
+
+/* Abschnitte und Zeiten */
+"Study block" = "Lernblock";
+"Study block %lld" = "Lernblock %lld";
+"Study block %lld of %lld" = "Lernblock %1$lld von %2$lld";
+"Short break" = "Kurze Pause";
+"Long break" = "Lange Pause";
+"%lld sec" = "%lld Sek.";
+"%lld min" = "%lld Min.";
+"%lld hr" = "%lld Std.";
+"%lld hr %lld min" = "%1$lld Std. %2$lld Min.";
+"min" = "Min.";
+
+/* Kopf */
+"%@ left" = "Noch %@";
+"%@ total" = "%@ insgesamt";
+"Done at %@" = "Fertig um %@";
+"%@ of study" = "%@ lernen";
+"%@ of breaks" = "%@ Pause";
+"Session complete" = "Sitzung abgeschlossen";
+"Session progress" = "Fortschritt der Sitzung";
+
+/* Planen */
+"Focus" = "Fokus";
+"Tested in a study with students: less tired and distracted, same amount done." = "In einer Studie mit Studierenden getestet: weniger müde und abgelenkt, gleich viel geschafft.";
+"Deep Work" = "Vertieft";
+"Same ratio with fewer interruptions, for hard topics. Not tested directly in this form." = "Gleiches Verhältnis mit weniger Unterbrechungen, für schwere Themen. So nicht direkt getestet.";
+"Study Day" = "Lerntag";
+"Like Deep Work, with a long break in the middle. Not tested directly in this form." = "Wie Vertieft, mit einer langen Pause in der Mitte. So nicht direkt getestet.";
+"%lld × %lld + %lld min" = "%1$lld × %2$lld + %3$lld Min.";
+"Break" = "Pause";
+"Rounds" = "Runden";
+"None" = "Keine";
+"After every block" = "Nach jedem Block";
+"Every %lld blocks" = "Nach je %lld Blöcken";
+"Long break length" = "Dauer der langen Pause";
+"Start the next section automatically" = "Nächsten Abschnitt automatisch starten";
+"Sound at each change" = "Ton beim Wechsel";
+"Music, a different piece for each block" = "Musik, je Block ein anderes Stück";
+"Decrease %@" = "%@ verringern";
+"Increase %@" = "%@ erhöhen";
+
+/* Lernen */
+"Back to the start; again for the previous section" = "Zurück zum Anfang, noch einmal: voriger Abschnitt";
+"Skip this section" = "Abschnitt überspringen";
+"Add 5 min" = "5 Min. länger";
+"End Session" = "Sitzung beenden";
+"End this session?" = "Sitzung beenden?";
+"End" = "Beenden";
+"Keep Studying" = "Weiterlernen";
+"You will lose this session’s progress. Your plan stays." = "Der Fortschritt dieser Sitzung geht verloren. Dein Plan bleibt.";
+"Start Block" = "Block starten";
+"Start Break" = "Pause starten";
+"Last block" = "Letzter Block";
+"Next: %@" = "Danach: %@";
+"Next: %@ break" = "Danach: %@ Pause";
+"Schedule" = "Ablauf";
+"What are you studying?" = "Was lernst du?";
+"Now" = "Jetzt";
+"Well done!" = "Geschafft!";
+"You studied for %@." = "Du hast %@ gelernt.";
+"Plan a New Session" = "Neue Sitzung planen";
+
+/* Musik */
+"Turn music off" = "Musik ausschalten";
+"Turn music on" = "Musik einschalten";
+"Volume" = "Lautstärke";
+"Music off" = "Musik aus";
+"Mist" = "Nebel";
+"Keys" = "Tasten";
+"Glass" = "Glas";
+"Break music" = "Pausenmusik";
+
+/* Mitteilungen */
+"Your study block is done." = "Dein Lernblock ist durch.";
+"All %lld study blocks are done." = "Alle %lld Lernblöcke sind durch.";
+"Take a breather for %@. Block %lld of %lld is done." = "%1$@ durchatmen. Block %2$lld von %3$lld ist geschafft.";
+"Start when you’re ready." = "Starte, wenn du so weit bist.";

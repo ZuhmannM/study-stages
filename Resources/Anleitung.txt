@@ -1,0 +1,12 @@
+STUDY STAGES INSTALLIEREN
+
+1. Study Stages auf den Ordner „Applications“ (Programme) ziehen.
+2. Study Stages im Programme-Ordner öffnen. macOS meldet, dass die App nicht
+   überprüft werden konnte. Auf „Fertig“ klicken, NICHT in den Papierkorb legen.
+3. Systemeinstellungen > Datenschutz & Sicherheit öffnen, nach unten scrollen
+   und bei Study Stages auf „Dennoch öffnen“ klicken. Mit dem Mac-Passwort bestätigen.
+
+Das ist nur beim ersten Mal nötig. Die Meldung kommt, weil die App nicht bei
+Apple beglaubigt ist.
+
+Voraussetzung: macOS 14 oder neuer.

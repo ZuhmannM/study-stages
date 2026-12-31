@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+  <title>Study Stages</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body class="hauptfenster">
+  <div id="griff"></div>
+  <header id="kopf"></header>
+  <main>
+    <section id="links"></section>
+    <aside><h2 data-t>Schedule</h2><ol id="ablauf"></ol></aside>
+  </main>
+  <dialog id="ende">
+    <h2 data-t>End this session?</h2>
+    <p data-t>You will lose this session’s progress. Your plan stays.</p>
+    <div><button class="bleib" autofocus data-t>Keep Studying</button><button class="weg" data-t>End</button></div>
+  </dialog>
+  <script type="module" src="ansicht.js"></script>
+</body>
+</html>

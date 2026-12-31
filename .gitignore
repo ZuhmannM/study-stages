@@ -1,0 +1,15 @@
+.build/
+dist/
+.DS_Store
+windows/node_modules/
+windows/build/
+*.dmg
+*.zip
+*.p8
+*.p12
+*.pem
+*.key
+*.cer
+.env*
+.claude/
+.swiftpm/

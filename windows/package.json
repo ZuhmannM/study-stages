@@ -1,0 +1,39 @@
+{
+  "name": "study-stages",
+  "productName": "Study Stages",
+  "version": "1.0.0",
+  "description": "Study sessions in blocks and breaks",
+  "author": "ZuhmannM",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "src/haupt.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/kern.test.js",
+    "paket": "npm test && electron-builder --win nsis --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "io.github.zuhmannm.studystages",
+    "electronLanguages": ["en-US", "de"],
+    "directories": { "output": "build", "buildResources": "bau" },
+    "files": ["src/**", "package.json"],
+    "extraResources": [
+      { "from": "../Resources/Musik", "to": "Musik", "filter": ["*.m4a"] },
+      { "from": "bau/symbol.ico", "to": "symbol.ico" }
+    ],
+    "win": { "icon": "bau/symbol.ico" },
+    "nsis": {
+      "artifactName": "StudyStages-Setup-1.0.${ext}",
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "shortcutName": "Study Stages",
+      "installerLanguages": ["en_US", "de_DE"]
+    }
+  }
+}

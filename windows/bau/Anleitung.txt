@@ -1,0 +1,20 @@
+﻿STUDY STAGES FÜR WINDOWS INSTALLIEREN
+
+1. Die ZIP-Datei entpacken (Rechtsklick > "Alle extrahieren").
+2. StudyStages-Setup-1.0.exe doppelklicken.
+3. Windows meldet vielleicht "Der Computer wurde durch Windows geschützt".
+   Dann auf "Weitere Informationen" und danach auf "Trotzdem ausführen" klicken.
+4. Study Stages installiert sich selbst und startet. Danach liegt es auf dem Desktop
+   und im Startmenü.
+
+Die Meldung kommt, weil die App nicht signiert ist.
+
+Gut zu wissen:
+- Schließt du das Fenster, läuft die Sitzung weiter. Du findest Study Stages unten
+  rechts neben der Uhr (eventuell hinter dem kleinen Pfeil ^).
+- Ein kleines Schild zeigt die Restzeit, wenn du woanders arbeitest.
+  Blau = Lernen, grün = Pause. Es lässt sich verschieben.
+- Beenden: Rechtsklick auf das Symbol neben der Uhr.
+- Entfernen: Einstellungen > Apps > Study Stages > Deinstallieren.
+
+Voraussetzung: Windows 10 oder 11 (64 Bit).
